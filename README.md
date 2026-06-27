@@ -2,7 +2,11 @@
 
 ## Project Description
 
-Technology development / academic research project. See source code for details.
+Chinese text sentiment analysis using NLP techniques. Analyzes restaurant/hotel reviews and food delivery comments.
+
+Key files:
+- `nlp_sentiment_analysis.py` - Main sentiment analysis script
+- `waimai_10k.csv` - Dataset of food delivery reviews
 
 ---
 
